@@ -178,7 +178,7 @@ proc sql; /*將欄位分類、建新欄位*/
 			else .
 		   end as edu,
 		   case when a.c1 in (991, 0) then 0
-			when a.c1 in (1-10) then 1
+			when 1<=a.c1<=10 then 1
 			else . 
 		   end as famsmoker,
 		   case when a.newss in (0, 1, 2, 3) then 0
